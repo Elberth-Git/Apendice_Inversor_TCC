@@ -1,5 +1,0 @@
-# Interface web, comunicação USB serial, tratamento das leituras e gráficos, nessa ordem.
-streamlit>=1.46,<2
-pyserial>=3.5,<4
-pandas>=2.0,<3
-plotly>=5.20,<7
